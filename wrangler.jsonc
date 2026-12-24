@@ -1,0 +1,7 @@
+{
+  // Cloudflare Workers settings: serves this folder as a static website.
+  // "name" must match the Worker's name in the Cloudflare dashboard.
+  "name": "badua-uk",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "." }
+}

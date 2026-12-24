@@ -1,0 +1,11 @@
+# Files that should not be published on the website
+.git
+.gitignore
+.github
+.vscode
+.wrangler
+.assetsignore
+node_modules
+wrangler.jsonc
+CNAME
+README.md
